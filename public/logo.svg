@@ -1,0 +1,21 @@
+<svg width="180" height="50" viewBox="0 0 180 50" xmlns="http://www.w3.org/2000/svg">
+  <!-- Blue person figure -->
+  <circle cx="12" cy="12" r="6" fill="#0096C7"/>
+  <path d="M9 16 Q6 20 4 24 Q2 28 6 32" stroke="#0096C7" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M6 32 Q3 36 7 40" stroke="#0096C7" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Orange wheelchair/path -->
+  <circle cx="6" cy="36" r="5" fill="#F58220"/>
+  <path d="M11 36 Q16 36 20 36 Q24 36 28 36" stroke="#F58220" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Company name -->
+  <text x="40" y="20" font-family="Arial, sans-serif" font-size="20" font-weight="bold">
+    <tspan fill="#0096C7">Insu</tspan>
+    <tspan fill="#F58220">rath</tspan>
+  </text>
+  
+  <!-- Tagline -->
+  <text x="40" y="35" font-family="Arial, sans-serif" font-size="10" fill="#0096C7" font-weight="500">
+    Suraksha har mod par
+  </text>
+</svg>
